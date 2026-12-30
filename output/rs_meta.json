@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "market_session": "2026-12-28",
-  "expected_market_session": "2026-12-28",
+  "market_session": "2026-12-29",
+  "expected_market_session": "2026-12-29",
   "lag_sessions": 0,
-  "generated_at": "2026-12-29T04:23:06.491813+00:00",
-  "stock_count": 5858,
+  "generated_at": "2026-12-30T02:52:43.366295+00:00",
+  "stock_count": 5854,
   "industry_count": 144
 }
